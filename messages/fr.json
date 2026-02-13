@@ -1,0 +1,118 @@
+{
+  "SiteHeader": {
+    "services": "Services",
+    "bikes": "Vélos",
+    "parts": "Pièces",
+    "about": "À propos",
+    "bookService": "Réserver"
+  },
+  "HomePage": {
+    "hero": {
+      "title": "Gardez vos roues",
+      "titleHighlight": "en mouvement",
+      "subtitle": "Votre destination locale pour des réparations de vélos expertes, des montages sur mesure et des pièces de qualité. Nous traitons chaque vélo comme le nôtre.",
+      "shopBikes": "Voir les vélos"
+    },
+    "brands": {
+      "title": "Revendeur agréé pour"
+    },
+    "services": {
+      "title": "Services experts",
+      "description": "Des crevaisons aux révisions complètes de suspension, nos mécaniciens certifiés s'occupent de tout avec précision et soin.",
+      "tuneUps": {
+        "title": "Mises au point",
+        "description": "Contrôles de sécurité et réglages complets.",
+        "item1": "Réglage des freins",
+        "item2": "Réglage des vitesses",
+        "item3": "Voilage des roues"
+      },
+      "suspension": {
+        "title": "Suspension",
+        "description": "Entretien de fourche et amortisseur pour un pilotage fluide.",
+        "item1": "Remplacement des joints",
+        "item2": "Changement de fluide",
+        "item3": "Réglage de suspension"
+      },
+      "customBuilds": {
+        "title": "Montages sur mesure",
+        "description": "Imaginez-le, et nous le construirons à partir du cadre.",
+        "item1": "Préparation du cadre",
+        "item2": "Sélection des pièces",
+        "item3": "Assemblage professionnel"
+      },
+      "quickFixes": {
+        "title": "Réparations rapides",
+        "description": "Service instantané le jour même pour les petites réparations.",
+        "item1": "Crevaisons réparées",
+        "item2": "Installation de chaîne",
+        "item3": "Purge des freins"
+      }
+    },
+    "bikes": {
+      "title": "Nouveautés",
+      "subtitle": "Découvrez nos derniers vélos et cadres.",
+      "viewAll": "Voir tous les vélos",
+      "new": "Nouveau",
+      "bikeDescription": "Vélo de trail tout suspendu, cadre carbone.",
+      "viewDetails": "Voir les détails"
+    },
+    "cta": {
+      "title": "Prêt à améliorer votre monture ?",
+      "subtitle": "Passez au magasin aujourd'hui pour une consultation gratuite ou essayez l'un de nos vélos en stock.",
+      "getDirections": "Itinéraire",
+      "callUs": "Appelez-nous"
+    },
+    "contact": {
+      "sendMessage": "Envoyez-nous un message",
+      "responseTime": "Nous répondons généralement dans un délai d'un jour ouvrable.",
+      "name": "Nom",
+      "namePlaceholder": "Votre nom",
+      "email": "Courriel",
+      "emailPlaceholder": "votre@email.com",
+      "subject": "Objet",
+      "subjectPlaceholder": "Comment pouvons-nous vous aider ?",
+      "message": "Message",
+      "messagePlaceholder": "Dites-nous en plus sur votre vélo ou le service dont vous avez besoin...",
+      "send": "Envoyer le message",
+      "getInTouch": "Contactez-nous",
+      "getInTouchDescription": "Vous avez une question sur nos services ou souhaitez planifier une réparation ? Remplissez le formulaire et nous vous répondrons dans les 24 heures.",
+      "emailLabel": "Courriel",
+      "phoneLabel": "Téléphone"
+    },
+    "visit": {
+      "title": "Visitez la boutique",
+      "description": "Nous sommes situés au cœur du centre-ville, juste à côté de la piste cyclable principale. Passez nous voir pour un café et parler vélo avec notre équipe.",
+      "address": "Adresse",
+      "addressValue": "123 Bike Lane, Cycling City, CC 90210",
+      "hours": "Horaires",
+      "hoursMF": "Lun-Ven : 9h - 18h",
+      "hoursSat": "Sam : 10h - 16h",
+      "contactLabel": "Contact"
+    }
+  },
+  "SiteFooter": {
+    "description": "Votre expert local pour les réparations de vélos, les montages sur mesure et les pièces de qualité. À votre service depuis 2005.",
+    "services": "Services",
+    "fullTuneUp": "Mise au point complète",
+    "flatRepair": "Réparation de crevaison",
+    "wheelBuilding": "Montage de roues",
+    "suspensionService": "Service de suspension",
+    "customBuilds": "Montages sur mesure",
+    "hours": "Horaires",
+    "monFri": "Lun - Ven",
+    "monFriHours": "9h - 18h",
+    "saturday": "Samedi",
+    "satHours": "10h - 16h",
+    "sunday": "Dimanche",
+    "closed": "Fermé",
+    "newsletter": "Infolettre",
+    "newsletterDescription": "Recevez les dernières nouvelles sur les nouveautés et les ateliers.",
+    "emailPlaceholder": "Entrez votre courriel",
+    "subscribe": "S'abonner",
+    "copyright": "CycloSoin. Tous droits réservés."
+  },
+  "LanguageSwitcher": {
+    "en": "English",
+    "fr": "Français"
+  }
+}

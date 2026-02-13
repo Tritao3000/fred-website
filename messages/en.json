@@ -1,0 +1,118 @@
+{
+  "SiteHeader": {
+    "services": "Services",
+    "bikes": "Bikes",
+    "parts": "Parts",
+    "about": "About",
+    "bookService": "Book Service"
+  },
+  "HomePage": {
+    "hero": {
+      "title": "Keep Your Wheels",
+      "titleHighlight": "Spinning",
+      "subtitle": "Your local destination for expert bike repairs, custom builds, and premium parts. We treat every bike like our own.",
+      "shopBikes": "Shop Bikes"
+    },
+    "brands": {
+      "title": "Authorized Dealer For"
+    },
+    "services": {
+      "title": "Expert Services",
+      "description": "From flat tires to full suspension overhauls, our certified mechanics handle it all with precision and care.",
+      "tuneUps": {
+        "title": "Tune-Ups",
+        "description": "Comprehensive safety checks and adjustments.",
+        "item1": "Brake Adjustment",
+        "item2": "Gear Tuning",
+        "item3": "Wheel Truing"
+      },
+      "suspension": {
+        "title": "Suspension",
+        "description": "Fork and shock service for smooth riding.",
+        "item1": "Seal Replacement",
+        "item2": "Fluid Change",
+        "item3": "Tuning Setup"
+      },
+      "customBuilds": {
+        "title": "Custom Builds",
+        "description": "Dream it, and we'll build it from the frame up.",
+        "item1": "Frame Prep",
+        "item2": "Part Selection",
+        "item3": "Pro Assembly"
+      },
+      "quickFixes": {
+        "title": "Quick Fixes",
+        "description": "Same-day instant service for minor repairs.",
+        "item1": "Flats Fixed",
+        "item2": "Chain Install",
+        "item3": "Brake Bleeds"
+      }
+    },
+    "bikes": {
+      "title": "New Arrivals",
+      "subtitle": "Check out our latest bikes and frames.",
+      "viewAll": "View All Bikes",
+      "new": "New",
+      "bikeDescription": "Full suspension trail bike, carbon frame.",
+      "viewDetails": "View Details"
+    },
+    "cta": {
+      "title": "Ready to upgrade your ride?",
+      "subtitle": "Stop by the shop today for a free consultation or test ride any of our in-stock bikes.",
+      "getDirections": "Get Directions",
+      "callUs": "Call Us"
+    },
+    "contact": {
+      "sendMessage": "Send us a message",
+      "responseTime": "We typically respond within one business day.",
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "subject": "Subject",
+      "subjectPlaceholder": "How can we help?",
+      "message": "Message",
+      "messagePlaceholder": "Tell us more about your bike or the service you need...",
+      "send": "Send Message",
+      "getInTouch": "Get In Touch",
+      "getInTouchDescription": "Have a question about our services or want to schedule a repair? Fill out the form and we'll get back to you within 24 hours.",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone"
+    },
+    "visit": {
+      "title": "Visit The Shop",
+      "description": "We are located in the heart of downtown, right next to the main cycling path. Drop by for a coffee and talk bikes with our team.",
+      "address": "Address",
+      "addressValue": "123 Bike Lane, Cycling City, CC 90210",
+      "hours": "Hours",
+      "hoursMF": "Mon-Fri: 9am - 6pm",
+      "hoursSat": "Sat: 10am - 4pm",
+      "contactLabel": "Contact"
+    }
+  },
+  "SiteFooter": {
+    "description": "Your local expert for bicycle repairs, custom builds, and premium parts. Keeping you rolling since 2005.",
+    "services": "Services",
+    "fullTuneUp": "Full Tune-up",
+    "flatRepair": "Flat Repair",
+    "wheelBuilding": "Wheel Building",
+    "suspensionService": "Suspension Service",
+    "customBuilds": "Custom Builds",
+    "hours": "Hours",
+    "monFri": "Mon - Fri",
+    "monFriHours": "9am - 6pm",
+    "saturday": "Saturday",
+    "satHours": "10am - 4pm",
+    "sunday": "Sunday",
+    "closed": "Closed",
+    "newsletter": "Newsletter",
+    "newsletterDescription": "Get the latest updates on new arrivals and workshops.",
+    "emailPlaceholder": "Enter your email",
+    "subscribe": "Subscribe",
+    "copyright": "CycloSoin. All rights reserved."
+  },
+  "LanguageSwitcher": {
+    "en": "English",
+    "fr": "Français"
+  }
+}

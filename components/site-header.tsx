@@ -1,14 +1,17 @@
 "use client"
 
 import Image from "next/image"
-import Link from "next/link"
+import { Link } from "@/i18n/navigation"
 import { Button } from "@/components/ui/button"
 import { Phone } from "lucide-react"
 import { useEffect, useState } from "react"
 import { cn } from "@/lib/utils"
+import { useTranslations } from "next-intl"
+import { LanguageSwitcher } from "@/components/language-switcher"
 
 export function SiteHeader() {
   const [isScrolled, setIsScrolled] = useState(false)
+  const t = useTranslations("SiteHeader")
 
   useEffect(() => {
     const handleScroll = () => {
@@ -40,24 +43,26 @@ export function SiteHeader() {
           </Link>
           <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
             <Link href="#services" className="hover:text-primary transition-colors">
-              Services
+              {t("services")}
             </Link>
             <Link href="#bikes" className="hover:text-primary transition-colors">
-              Bikes
+              {t("bikes")}
             </Link>
             <Link href="#parts" className="hover:text-primary transition-colors">
-              Parts
+              {t("parts")}
             </Link>
             <Link href="#about" className="hover:text-primary transition-colors">
-              About
+              {t("about")}
             </Link>
+            <span className=" w-px h-4 bg-border" />
+            <LanguageSwitcher />
           </nav>
           <div className="flex items-center gap-4">
             <Button variant="outline" className={cn("hidden sm:flex", isScrolled && "hidden lg:flex")}>
               <Phone className="h-4 w-4" />
               (555) 123-4567
             </Button>
-            <Button>Book Service</Button>
+            <Button>{t("bookService")}</Button>
           </div>
         </div>
       </div>
